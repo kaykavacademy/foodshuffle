@@ -232,7 +232,7 @@ export const ThisWeek: React.FC = () => {
         <h1 className="font-display text-3xl font-bold text-primary">This Week</h1>
         <div className="ml-auto">
           <Button
-            variant="accent"
+            variant="info"
             onClick={() => void generate(true)}
             isLoading={busy}
             leftIcon={<HugeiconsIcon icon={RepeatIcon} size={18} />}
