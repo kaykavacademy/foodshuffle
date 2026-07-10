@@ -1,0 +1,87 @@
+/* Fonts */
+@import "@fontsource/inter/index.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+
+@import "@fontsource/fraunces/index.css";
+@import "@fontsource/fraunces/400.css";
+@import "@fontsource/fraunces/600.css";
+@import "@fontsource/fraunces/700.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: #f3e8cc;
+    --surface: #fbf6ea;
+    --text: #18542a;
+    --text-muted: #3c5a44;
+    --primary: #18542a;
+    --primary-fg: #ffffff;
+    /* Crisp Carrot darkened from brand #f96015 (only 3.13:1 with white) so
+       accent fills pass WCAG AA at normal text size: white on #c2410c = 5.18:1,
+       and >= 3:1 as a focus indicator against the cream background. */
+    --accent: #c2410c;
+    --accent-fg: #ffffff;
+    /* Tomato Burst darkened from #d52518 (4.19:1 on cream bg — fails AA as
+       text). #c92114 clears 4.5:1 on bg AND surface, and lifts white-on-fill
+       to 5.66:1, while staying closest to the brand red. */
+    --danger: #c92114;
+    --danger-fg: #ffffff;
+    --highlight: #ffc926;
+    --highlight-fg: #12180f;
+    --success: #9abc05;
+    --success-fg: #12180f;
+    --disabled-bg: #dfd7c0;
+    --disabled-fg: #404a3d;
+  }
+
+  .dark {
+    --bg: #12180f;
+    --surface: #1b2416;
+    --text: #f3e8cc;
+    --text-muted: #c3cbb2;
+    --primary: #7fce8f;
+    --primary-fg: #0e1409;
+    --accent: #ff8a4d;
+    --accent-fg: #12180f;
+    --danger: #ff6a5c;
+    --danger-fg: #12180f;
+    --highlight: #ffc926;
+    --highlight-fg: #12180f;
+    --success: #b6dc3a;
+    --success-fg: #12180f;
+    --disabled-bg: #283222;
+    --disabled-fg: #90a08a;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  /* Premium Accessible Focus States */
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+/* Orchestrated plan reveal: day cards stagger in via animation-delay set inline.
+   Respects reduced motion. */
+@keyframes plan-reveal {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+.plan-reveal {
+  animation: plan-reveal 0.45s ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .plan-reveal { animation: none; }
+}

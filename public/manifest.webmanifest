@@ -1,0 +1,12 @@
+{
+  "name": "FoodShuffle",
+  "short_name": "FoodShuffle",
+  "description": "Local-first weekly meal planner",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3e8cc",
+  "theme_color": "#18542a",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
