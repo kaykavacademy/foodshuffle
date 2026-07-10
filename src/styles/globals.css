@@ -36,6 +36,10 @@
     --highlight-fg: #12180f;
     --success: #9abc05;
     --success-fg: #12180f;
+    /* Blue for informational actions: white on #1d4ed8 = 6.7:1 (AA), and the
+       fill clears 3:1 against both cream bg and surface. */
+    --info: #1d4ed8;
+    --info-fg: #ffffff;
     --disabled-bg: #dfd7c0;
     --disabled-fg: #404a3d;
   }
@@ -55,6 +59,8 @@
     --highlight-fg: #12180f;
     --success: #b6dc3a;
     --success-fg: #12180f;
+    --info: #93c5fd;
+    --info-fg: #12180f;
     --disabled-bg: #283222;
     --disabled-fg: #90a08a;
   }

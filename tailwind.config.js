@@ -32,6 +32,10 @@ export default {
           DEFAULT: "var(--success)",
           fg: "var(--success-fg)",
         },
+        info: {
+          DEFAULT: "var(--info)",
+          fg: "var(--info-fg)",
+        },
         "disabled-bg": "var(--disabled-bg)",
         "disabled-fg": "var(--disabled-fg)",
       },

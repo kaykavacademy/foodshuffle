@@ -2,7 +2,7 @@ import React from 'react';
 import { cn } from '../lib/utils';
 
 export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: 'primary' | 'accent' | 'ghost' | 'danger';
+  variant?: 'primary' | 'accent' | 'ghost' | 'danger' | 'info';
   size?: 'sm' | 'md' | 'lg';
   isLoading?: boolean;
   leftIcon?: React.ReactNode;
@@ -24,6 +24,8 @@ export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElemen
  *    Danger Dark: Dark Green (#12180f) on Bright Tomato (#ff6a5c) -> ~6.4:1 (AA)
  * 4. Ghost Light: Forest Green (#18542a) on Cream (#f3e8cc) -> ~7.4:1 (AAA)
  *    Ghost Dark: Cream (#f3e8cc) on Dark Green (#12180f) -> ~14.8:1 (AAA)
+ * 5. Info Light: White (#ffffff) on Blue (#1d4ed8) -> ~6.7:1 (AA)
+ *    Info Dark: Dark Green (#12180f) on Light Blue (#93c5fd) -> ~10.0:1 (AAA)
  *
  * Loading state: exposed via aria-busy + aria-disabled (NOT the native
  * `disabled` attribute) so the control stays in the tab order and screen
@@ -52,6 +54,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       primary: 'bg-primary text-primary-fg shadow-xs hover:opacity-90 active:bg-primary/95',
       accent: 'bg-accent text-accent-fg shadow-xs hover:opacity-90 active:bg-accent/95',
       danger: 'bg-danger text-danger-fg shadow-xs hover:opacity-90 active:bg-danger/95',
+      info: 'bg-info text-info-fg shadow-xs hover:opacity-90 active:bg-info/95',
       ghost: 'bg-transparent text-text hover:bg-text/5 active:bg-text/10 border border-text/15'
     };
 
